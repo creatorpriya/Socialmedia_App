@@ -1,0 +1,30 @@
+{
+  "name": "login",
+  "version": "1.0.0",
+  "description": "",
+  "main": "facebookComments.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Priya",
+  "type": "module",
+  "license": "ISC",
+  "dependencies": {
+    "@atproto/api": "^0.13.35",
+    "aws-sdk": "^2.1605.0",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "feedparser": "^2.2.10",
+    "https": "^1.0.0",
+    "mongodb": "^4.8.1",
+    "node-fetch": "^3.3.2",
+    "package.json": "^2.0.1",
+    "path": "^0.12.7",
+    "rss-parser": "^3.13.0",
+    "snoowrap": "^1.23.0",
+    "winston": "^3.13.0",
+    "winston-daily-rotate-file": "^5.0.0",
+    "xml2js": "^0.6.2"
+  }
+}
